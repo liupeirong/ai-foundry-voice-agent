@@ -1,0 +1,24 @@
+[project]
+name = "agent-with-voice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp==3.11.18",
+    "azure-ai-voicelive>=1.0.0b4",
+    "azure-core==1.35.0",
+    "azure-identity==1.22.0",
+    "certifi==2025.4.26",
+    "cffi==1.17.1",
+    "cryptography==44.0.3",
+    "numpy==2.2.5",
+    "pyaudio>=0.2.14",
+    "pycparser==2.22",
+    "python-dotenv==1.1.0",
+    "requests==2.32.3",
+    "sounddevice==0.5.1",
+    "typing-extensions==4.13.2",
+    "urllib3==2.4.0",
+    "websocket-client==1.8.0",
+]
